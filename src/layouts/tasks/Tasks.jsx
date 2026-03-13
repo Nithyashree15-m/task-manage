@@ -18,7 +18,7 @@ import {
 import AddTaskModal from './modals/AddTask';
 import ReadTaskModal from './modals/ReadTask';
 import { IoMdAdd } from "react-icons/io";
-import axios from 'axios';
+
 
 function Tasks() {
     const [isAddTaskModalOpen, setIsAddTaskModalOpen] = useState(false);
